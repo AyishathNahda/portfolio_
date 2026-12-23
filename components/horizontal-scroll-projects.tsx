@@ -27,17 +27,6 @@ const projects = [
     github: "https://github.com/kalviumcommunity/StudyBuddy-AI",
     live: "https://yourstudymateaai.netlify.app/",
   },
-  {
-    id: 3,
-    title: "Orchestra UI",
-    subtitle: "AI-Generated Component Library",
-    description: "A modern UI system featuring components designed with AI assistance, focusing on clean aesthetics, accessibility, and developer experience.Built with speed using v0 and cursor.",
-    tech: ["React", "Tailwind CSS", "Framer Motion", "Radix UI"],
-    color: "from-emerald-500/20 to-teal-500/20",
-    year: "2026",
-    github: "https://github.com/AyishathNahda/Orchestra_UI-_An_AI_Generated_Component_Library",
-    live: "https://orchestra-ui-an-ai-generated-compon.vercel.app/",
-  },
 ];
 
 export function HorizontalScrollProjects() {
